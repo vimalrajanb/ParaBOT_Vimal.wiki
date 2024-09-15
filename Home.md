@@ -1,6 +1,8 @@
-![image](https://github.com/vimalrajanb/ParaBOT_Vimal/blob/main/Parabot.png)
 
 Vimal's ParaBOT - Blog Generator
+
+![image](https://github.com/vimalrajanb/ParaBOT_Vimal/blob/main/Parabot.png)
+
 
 I have created a simple article generation tool using Streamlit and HuggingFace LLMs via the langchain and HuggingFaceEndpoint modules. The app generates a blog based on user inputs, such as the topic, word count, and writing style, using the Mistral-7B model.
 
